@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1084473282948",
+    "project_id": "guest-registration-system",
+    "storage_bucket": "guest-registration-system.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1084473282948:android:e848cbbb52813233694dd1",
+        "android_client_info": {
+          "package_name": "com.example.guest_registration_system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgyVnEVGN2UKUhHTeoVVTtNXg-wBPEgFg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

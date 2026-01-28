@@ -1,0 +1,29 @@
+buildscript {
+    repositories {
+        google() // Required for Firebase
+        mavenCentral() // Recommended for AndroidX and other dependencies
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.2.1' // Use a compatible version for your project
+        classpath 'com.google.gms:google-services:4.4.0' // Add Google services classpath
+    }
+}
+
+allprojects {
+    repositories {
+        google() // Required
+        mavenCentral() // Recommended
+    }
+}
+
+rootProject.buildDir = "../build"
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+}
+subprojects {
+    project.evaluationDependsOn(":app")
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}
